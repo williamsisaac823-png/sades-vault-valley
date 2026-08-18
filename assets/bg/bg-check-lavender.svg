@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <pattern id="check" width="160" height="160" patternUnits="userSpaceOnUse">
+      <rect width="160" height="160" fill="#C4B0FF"/>
+      <rect x="0" y="0" width="80" height="80" fill="#B49DFB"/>
+      <rect x="80" y="80" width="80" height="80" fill="#B49DFB"/>
+    </pattern>
+    <linearGradient id="lift" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4B0FF" stop-opacity=".85"/>
+      <stop offset=".45" stop-color="#C4B0FF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#C4B0FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#check)"/>
+  <rect width="1600" height="1000" fill="url(#lift)"/>
+</svg>

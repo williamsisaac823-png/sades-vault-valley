@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <defs>
+    <pattern id="rows" width="720" height="176" patternUnits="userSpaceOnUse">
+      <g font-family="'Azeret Mono','Courier New',monospace" font-size="13" fill="#221A38" opacity=".09" letter-spacing="2">
+        <text x="40" y="30">0134 · CARHARTT DETROIT JKT · L · BIN B-11</text>
+        <text x="40" y="74">0127 · PASTEL SHOULDER BAG · OS · BIN C-01</text>
+        <text x="40" y="118">S0107 · SWOOSH HOODIE · SOLD 14.07.26</text>
+        <text x="40" y="162">0118 · LILAC CANVAS HIGH TOP · 7 · BIN D-03</text>
+      </g>
+      <g stroke="#D8D3E8" stroke-width="1">
+        <line x1="0" y1="44" x2="720" y2="44"/>
+        <line x1="0" y1="88" x2="720" y2="88"/>
+        <line x1="0" y1="132" x2="720" y2="132"/>
+        <line x1="0" y1="176" x2="720" y2="176"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="1400" height="1000" fill="#F7F5FB"/>
+  <rect width="1400" height="1000" fill="url(#rows)"/>
+  <line x1="118" y1="0" x2="118" y2="1000" stroke="#FF3B1F" stroke-opacity=".28" stroke-width="2"/>
+  <line x1="126" y1="0" x2="126" y2="1000" stroke="#FF3B1F" stroke-opacity=".14" stroke-width="1"/>
+</svg>
