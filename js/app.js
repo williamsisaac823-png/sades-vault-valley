@@ -147,7 +147,9 @@
   function renderSold() {
     $("#soldGrid").innerHTML = SOLD.map(function (s) {
       return '<div class="card card--sold reveal">' +
-        '<div class="card__tile" style="background:' + esc(s.tile) + '"><div class="stamp">SOLD</div></div>' +
+        '<div class="card__tile" style="background:' + esc(s.tile) + '">' +
+        '<span class="tilefill__sku" style="position:absolute;opacity:.25">' + esc(s.sku) + "</span>" +
+        '<div class="stamp">SOLD</div></div>' +
         '<div class="card__title">' + esc(s.title) + "</div>" +
         '<div class="card__meta">' + esc(s.sku) + " · " + esc(s.date) + "</div>" +
         '<div class="card__price">$' + esc(s.price) + "</div></div>";
